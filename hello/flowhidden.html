@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            width: 300px;
+            height: 120px;
+            border: 2px solid #333;
+            margin-bottom: 30px;
+            position: relative;
+            background: #f9f9f9;
+        }
+        .visible{
+            overflow: visible;
+        }
+        .hidden{
+            overflow:hidden
+        }
+        .car{
+            width: 200px;
+            position: absolute;
+            left: 200px;
+            top: 50%;
+            transform: translate(-50%);
+        }
+
+    </style>
+</head>
+<body>
+    <h2>without overflow</h2>
+    <div class="container visible">
+        <img src="car1-removebg-preview.png" alt="" class="car">
+    </div>
+    <h2>with overflow</h2>
+    <div class="container hidden">
+        <img src="car1-removebg-preview.png" alt="" class="car">
+    </div>
+
+
+
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .car-container{
+            width: 600px;
+            height: 200px;
+            border: 2px dashed green;
+            position: relative;
+            overflow: hidden;
+        }
+        .car{
+            width: 100px;
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translate(-50%);
+            transition: left 2s ease-in-out;
+
+        }
+        .car-container:hover .car{
+            left: 500px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="car-container">
+        <img src="car1-removebg-preview.png" alt="" class="car">
+    </div>
+    
+</body>
+</html>
